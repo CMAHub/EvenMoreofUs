@@ -1,0 +1,25 @@
+{
+  "2026": {
+    "max_hourly_daycare": 11.23,
+    "max_hourly_bso": 9.98,
+    "monthly_hour_cap": 230,
+    "income_steps": [
+      {"income_up_to": 30000, "first_child_pct": 96.0, "second_child_pct": 96.0},
+      {"income_up_to": 70000, "first_child_pct": 84.0, "second_child_pct": 95.0},
+      {"income_up_to": 130000, "first_child_pct": 71.0, "second_child_pct": 94.0},
+      {"income_up_to": 9999999, "first_child_pct": 33.0, "second_child_pct": 67.0}
+    ]
+  },
+  "2027": {
+    "fallback_to_2026": true,
+    "max_hourly_daycare": 11.23,
+    "max_hourly_bso": 9.98,
+    "monthly_hour_cap": 230,
+    "income_steps": [
+      {"income_up_to": 30000, "first_child_pct": 96.0, "second_child_pct": 96.0},
+      {"income_up_to": 70000, "first_child_pct": 84.0, "second_child_pct": 95.0},
+      {"income_up_to": 130000, "first_child_pct": 71.0, "second_child_pct": 94.0},
+      {"income_up_to": 9999999, "first_child_pct": 33.0, "second_child_pct": 67.0}
+    ]
+  }
+}

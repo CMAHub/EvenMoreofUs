@@ -1,0 +1,12 @@
+{
+  "daycare_name": "Villa Bloom Thomsonlaan 77",
+  "daycare_hourly_rate": 14.6,
+  "daycare_hours_per_day": 11.0,
+  "daycare_opening_hours": "07:30-18:30",
+  "bso_name": "DAK Kindercentra",
+  "bso_start_time_label": "14:45",
+  "bso_schoolweek_packages": {"0": 0.0, "1": 167.91, "3": 503.87, "4": 671.78},
+  "bso_wednesday_packages": {"0": 0.0, "1": 290.7},
+  "bso_holiday_hourly_rate": 9.5,
+  "babysitter_hourly_rate": 17.0
+}
