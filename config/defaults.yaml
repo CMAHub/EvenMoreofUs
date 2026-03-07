@@ -1,0 +1,38 @@
+{
+  "defaults": {
+    "family": {
+      "location_label": "Den Haag",
+      "school_region": "Zuid",
+      "first_child_birth_month": "2022-08",
+      "first_child_school_start_month": "2026-09",
+      "second_child_due_date": "2026-10-19"
+    },
+    "father": {
+      "gross_annual_income": 121115,
+      "annual_pto_days": 25,
+      "weekly_hours": 40,
+      "weekly_working_days": ["Mon", "Tue", "Wed", "Thu", "Fri"],
+      "paid_parental_leave_payout_pct": 70,
+      "birth_leave_payout_pct": 100,
+      "additional_partner_leave_payout_pct": 70,
+      "holiday_allowance_pct": 8.0
+    },
+    "mother": {
+      "gross_annual_income": 68933,
+      "annual_pto_days": 42,
+      "weekly_hours": 36,
+      "weekly_working_days": ["Mon", "Tue", "Wed", "Thu", "Fri"],
+      "maternity_leave_payout_pct": 100,
+      "cao_paid_parental_leave_pct": 70,
+      "year_end_bonus_enabled": true,
+      "year_end_bonus_pct": 8.3,
+      "holiday_allowance_pct": 8.0,
+      "future_pattern_option": "4_days_wed_off"
+    },
+    "housing": {
+      "annual_mortgage_interest_deduction": 11284,
+      "woz_value": 640000,
+      "tax_partner_mode": true
+    }
+  }
+}

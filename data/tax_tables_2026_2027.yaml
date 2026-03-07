@@ -1,0 +1,35 @@
+{
+  "2026": {
+    "brackets": [
+      {"up_to": 80000, "rate": 0.3697},
+      {"up_to": 0, "rate": 0.495}
+    ],
+    "general_credit_max": 3362,
+    "general_credit_phaseout_start": 24813,
+    "general_credit_phaseout_rate": 0.0663,
+    "labor_credit_max": 5532,
+    "labor_credit_phaseout_start": 43000,
+    "labor_credit_phaseout_rate": 0.0651,
+    "iack_enabled": true,
+    "iack_amount": 2815,
+    "uwv_max_daily_wage": 290.67,
+    "eigenwoningforfait_pct": 0.35
+  },
+  "2027": {
+    "fallback_to_2026": true,
+    "brackets": [
+      {"up_to": 80000, "rate": 0.3697},
+      {"up_to": 0, "rate": 0.495}
+    ],
+    "general_credit_max": 3362,
+    "general_credit_phaseout_start": 24813,
+    "general_credit_phaseout_rate": 0.0663,
+    "labor_credit_max": 5532,
+    "labor_credit_phaseout_start": 43000,
+    "labor_credit_phaseout_rate": 0.0651,
+    "iack_enabled": true,
+    "iack_amount": 2815,
+    "uwv_max_daily_wage": 290.67,
+    "eigenwoningforfait_pct": 0.35
+  }
+}
